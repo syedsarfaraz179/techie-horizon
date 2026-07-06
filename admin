@@ -1,0 +1,9 @@
+#!/bin/bash
+# purpose: momory and cpu utilization purpose
+# date: 02/07/2026
+
+top | head -10
+df -h
+du -k
+uptime
+iostat

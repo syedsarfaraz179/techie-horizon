@@ -1,0 +1,11 @@
+#!/bin/bash
+# pupose: testing file
+# date: 9/6/26
+# modification: 9/6/26
+
+pwd
+ls
+date
+cal
+whoami
+touch 1 2 3 
